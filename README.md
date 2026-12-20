@@ -4,7 +4,7 @@
 
 🔗 **Live Portfolio:** [shaizasiddiquedev.github.io](https://shaizasiddiquedev.github.io/)  
 💻 **Portfolio Code:** [github.com/shaizasiddiquedev/shaizasiddiquedev.github.io](https://github.com/shaizasiddiquedev/shaizasiddiquedev.github.io)  
-📄 [Resume (PDF)](https://github.com/shaizasiddiquedev/shaizasiddiquedev/blob/main/Shaiza_Siddique_Resume.pdf)
+📄 Resume (PDF):**(https://github.com/shaizasiddiquedev/shaizasiddiquedev/blob/main/Shaiza_Siddique_Resume.pdf)
 
 ---
 
