@@ -4,7 +4,8 @@
 
 🔗 **Live Portfolio:** [shaizasiddiquedev.github.io](https://shaizasiddiquedev.github.io/)  
 💻 **Portfolio Code:** [github.com/shaizasiddiquedev/shaizasiddiquedev.github.io](https://github.com/shaizasiddiquedev/shaizasiddiquedev.github.io)  
-📄 Resume (PDF):**[PK]
+📄 [Download Resume (PDF)](./Shaiza_Siddique_Resume.pdf)
+
 ---
 
 ### 🚀 Featured Work
